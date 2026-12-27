@@ -1,0 +1,4 @@
+pydantic>=2.9,<3
+playwright==1.60.0
+pytest>=8,<10
+
